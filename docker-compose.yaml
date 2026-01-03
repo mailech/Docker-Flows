@@ -1,0 +1,21 @@
+version: '5.0'
+services:
+  service1:
+    build: .
+    container_name: node-app
+    ports:
+      - '4000:4000'
+    volumes: 
+      - .:/app
+      
+  # service2:
+  
+  # webapp:
+  #   build:
+  #     context: .
+  #     dockerfile: Dockerfile
+  #   ports:
+  #     - "4000:4000"
+  #   volumes:
+  #     - .:/app
+  #   command: npm start
